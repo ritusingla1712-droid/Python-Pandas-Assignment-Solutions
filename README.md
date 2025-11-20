@@ -1,2 +1,19 @@
 # Python-Pandas-Assignment-Solutions
-Python and Pandas assignment repository containing basic programming, data structures (list, tuple, dict, set), loops, functions, and complete data analysis using Pandas including cleaning, grouping, pivot tables, and data visualization.
+This repository contains Python basics and Pandas data analysis practice.
+
+## Python Topics
+- Variables & datatypes
+- Conditions & loops
+- Lists, tuples, dictionaries, sets
+- Functions
+- Basic file handling
+
+## Pandas Topics
+- DataFrames & data cleaning
+- Filtering & sorting
+- GroupBy operations
+- Pivot tables
+- Merging & joining
+- Data visualization (Matplotlib)
+
+Perfect for beginners learning Python and data analysis
